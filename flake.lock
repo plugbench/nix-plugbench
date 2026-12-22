@@ -158,11 +158,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794424824,
-        "narHash": "sha256-qUm0ni3uUT3GZZgmK/VsKcjmNpghF7R33dpORYuO6i4=",
+        "lastModified": 1797959697,
+        "narHash": "sha256-Y696zVd7sM4FjIah93wuwB4egC2r8bmfjURNSJIuQmQ=",
         "owner": "plugbench",
         "repo": "kakoune-pluggo",
-        "rev": "c36b0172b6e3cfc8b35b4cf95f0692ecdaf0ab95",
+        "rev": "a25e2070eb616d434e97f6c2be491590fe7a5287",
         "type": "github"
       },
       "original": {
